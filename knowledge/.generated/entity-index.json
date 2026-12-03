@@ -12,6 +12,12 @@
     "path": "knowledge/memes/1967-pineapple-bombs.md"
   },
   {
+    "slug": "21st-century-wuxia",
+    "title": "香港武俠小說的當代轉型：從金庸到狼派",
+    "type": "context",
+    "path": "knowledge/context/themes/21st-century-wuxia.md"
+  },
+  {
     "slug": "a-modern-history-of-hong-kong",
     "title": "A Modern History of Hong Kong：香港近代史",
     "type": "book",
@@ -52,6 +58,12 @@
     "title": "李小龍",
     "type": "person",
     "path": "knowledge/people/bruce-lee.md"
+  },
+  {
+    "slug": "central-sheung-wan-taiping-shan",
+    "title": "中環、上環與太平山：權力、資本與歷史的原點",
+    "type": "context",
+    "path": "knowledge/context/places/central-sheung-wan-taiping-shan.md"
   },
   {
     "slug": "chan-ho-kei",
@@ -108,6 +120,12 @@
     "path": "knowledge/memes/drugs-and-underground-order.md"
   },
   {
+    "slug": "early-colonial-era",
+    "title": "早期殖民時代（1841—19世紀末）",
+    "type": "context",
+    "path": "knowledge/context/eras/early-colonial-era.md"
+  },
+  {
     "slug": "fictive-kinship",
     "title": "擬親屬／擬血親",
     "type": "meme",
@@ -154,6 +172,12 @@
     "title": "喜寶",
     "type": "book",
     "path": "knowledge/books/fiction/hibiscus/index.md"
+  },
+  {
+    "slug": "hk-mystery-fiction-wave",
+    "title": "香港推理小說的崛起（2010年代起）",
+    "type": "context",
+    "path": "knowledge/context/themes/hk-mystery-fiction-wave.md"
   },
   {
     "slug": "hong-kong-1967-riots-untold-story",
@@ -334,6 +358,12 @@
     "title": "倪匡",
     "type": "person",
     "path": "knowledge/people/ni-kuang.md"
+  },
+  {
+    "slug": "ni-xue-wisely-colonial-cold-war",
+    "title": "倪學：衛斯理系列的殖民與冷戰讀法",
+    "type": "context",
+    "path": "knowledge/context/themes/ni-xue-wisely-colonial-cold-war.md"
   },
   {
     "slug": "only-hong-kong-jin-yong",
