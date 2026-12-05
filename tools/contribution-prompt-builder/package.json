@@ -1,0 +1,13 @@
+{
+  "name": "contribution-prompt-builder",
+  "type": "module",
+  "private": true,
+  "main": "emit.js",
+  "quartz": {
+    "name": "contribution-prompt-builder",
+    "displayName": "Contribution Prompt Builder",
+    "description": "Publishes the client-side prompt builder and its generated entity index.",
+    "version": "1.0.0",
+    "category": "emitter"
+  }
+}

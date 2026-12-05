@@ -9,7 +9,7 @@
 
 ## 新增一本書
 
-**新書必須連結至知識庫中至少一個現有條目**——透過 `memes:`、`people:`，或指向現有人物頁面的 `authors:` slug 皆可。完全孤立、與現有內容毫無連結的新書條目不會被接受，因為這正正違背了meme／people層存在的意義。若想不到新書該如何連結，可以使用[貢獻提示產生工具](#不熟悉格式使用貢獻提示產生工具)（見下）幫忙尋找合適的連結點，或者一併提出新 meme／升級現有人物頁面。
+**新書必須連結至知識庫中至少一個現有條目**——透過 `memes:`、`people:`，或指向現有人物頁面的 `authors:` slug 皆可。完全孤立、與現有內容毫無連結的新書條目不會被接受，因為這正正違背了meme／people層存在的意義。若想不到新書該如何連結，可以使用[貢獻提示產生工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new?type=book)幫忙尋找合適的連結點，或者一併提出新 meme／升級現有人物頁面。
 
 1. 檢查是否已存在——以書名／作者／ISBN搜尋 `knowledge/books/`。
 2. 複製 `knowledge/books/_template.md` 至 `knowledge/books/fiction/{slug}/index.md` 或 `knowledge/books/non-fiction/{slug}/index.md`。
@@ -27,7 +27,7 @@
 4. 若人物生平涉及具爭議性的政治或法律歷史，須依 `.github/instructions/people.instructions.md`「Political sensitivity」一節處理，並經兩位核心審核者聯署方可合併。
 5. 開PR（新人物頁面及修改現有書籍可合併或分開提交）。
 
-不確定點寫？可用[貢獻提示產生工具](#不熟悉格式使用貢獻提示產生工具)，選擇「人物」分頁。
+不確定點寫？可用[人物貢獻提示產生工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new?type=person)。
 
 ## 新增一個meme／概念
 
@@ -35,23 +35,23 @@
 
 **最重要的規定**：每個 meme 必須表明自己是 fact-based（可查證的歷史事實）定 original-argument（本站自行提出的詮釋框架）——後者必須喺「## What it is」開頭明確聲明並非既有共識，詳見 `.github/instructions/memes.instructions.md`。混淆兩者、以事實的語氣陳述本站自己的論述，是本知識庫歷來最常被違反的規定。
 
-不確定如何選擇、或想順便連結至現有書籍？可用[貢獻提示產生工具](#不熟悉格式使用貢獻提示產生工具)，選擇「Meme／概念」分頁。
+不確定如何選擇、或想順便連結至現有書籍？可用[Meme／概念貢獻提示產生工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new?type=meme)。
 
 ## 新增資源
 
 資源頁面（圖書館、借閱平台、書店等）與人物頁面同一邏輯：純文字佔位符優先，達到**2 本或以上**書籍引用同一資源時，才升級為正式頁面 `knowledge/resources/{slug}.md`。詳見 `.github/instructions/resources.instructions.md`。
 
-不確定點寫？可用[貢獻提示產生工具](#不熟悉格式使用貢獻提示產生工具)，選擇「資源」分頁。
+不確定點寫？可用[資源貢獻提示產生工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new?type=resource)。
 
 ## 新增一篇context文章
 
 複製 `knowledge/context/_template.md`。若題材具政治或歷史爭議性，須加入 `## Perspectives` 一節——見 `.github/instructions/context.instructions.md`。不確定題材是否具爭議性時，預設加入該節較為安全，審核時刪走比事後補寫容易。
 
-想連結至相關現有書籍、或不確定格式？可用[貢獻提示產生工具](#不熟悉格式使用貢獻提示產生工具)，選擇「Context 文章」分頁。
+想連結至相關現有書籍、或不確定格式？可用[Context 文章貢獻提示產生工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new?type=context)。
 
 ### 不熟悉格式？使用貢獻提示產生工具
 
-網站上的〈生成貢獻提示〉工具（見首頁或 [contribution-prompt-builder](.github/prompts/contribution-prompt-builder.prompt.md)）涵蓋以上全部五種條目類型（書籍、人物、meme／概念、資源、context文章），可協助你：選定想新增的類型，填寫已知資料，選定連結方式（包括提出全新 meme、或升級現有人物／資源頁面），工具會自動組合出一段完整提示文字，供你複製並貼到任何AI聊天工具（如ChatGPT、Claude等），請AI代為生成符合本站格式的Markdown檔案初稿——涉及升級人物／資源頁面時，AI亦會一併生成需要修改的現有書籍檔案內容。生成後，你仍需按上述步驟檢查、開PR——這個工具只是幫你寫出格式正確的初稿，不代替人手審核流程。
+網站上的[生成貢獻提示工具](https://hong-kong-heritage-archive.github.io/hongkong-book/contribute/new)涵蓋以上五種條目。選定類型、填寫已知資料和連結方式後，把產生的提示複製到你慣用的 AI 聊天工具，請它撰寫 Markdown 初稿。升級人物或資源時，提示也會要求 AI 列出現有書目需要修改的欄位。請按上述步驟檢查初稿並在 GitHub 開 PR。
 
 ## 審核流程
 

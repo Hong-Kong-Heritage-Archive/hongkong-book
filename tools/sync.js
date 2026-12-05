@@ -169,7 +169,6 @@ function generateLandingPageMarkdown({ counts, generatedAt, repoBaseUrl, branch 
   const specUrl = `${repoBaseUrl}/blob/${branch}/docs/spec.md`
   const terminologyUrl = `${repoBaseUrl}/blob/${branch}/TERMINOLOGY.md`
   const contributingUrl = `${repoBaseUrl}/blob/${branch}/CONTRIBUTING.md`
-  const promptBuilderUrl = `${repoBaseUrl}/blob/${branch}/.github/prompts/contribution-prompt-builder.prompt.md`
   const noticeUrl = `${repoBaseUrl}/blob/${branch}/NOTICE.md`
   const bookTemplateUrl = `${repoBaseUrl}/blob/${branch}/knowledge/books/_template.md`
   const peopleTemplateUrl = `${repoBaseUrl}/blob/${branch}/knowledge/people/_template.md`
@@ -240,7 +239,7 @@ description: 以合法、開放授權方式建立可供人類與 AI 閱讀的香
 貢獻須使用你真實的GitHub身分。本計劃現階段不支援匿名或化名提交。
 
 - [貢獻指南（CONTRIBUTING.md）](${contributingUrl})
-- [生成貢獻提示工具](${promptBuilderUrl})
+- <a href="./contribute/new" data-router-ignore data-no-popover="true">生成貢獻提示工具</a>
 - [書籍模板](${bookTemplateUrl})
 - [人物模板](${peopleTemplateUrl})
 - [概念模板](${memeTemplateUrl})
@@ -437,7 +436,6 @@ async function main() {
   }
 
   const entityIndex = entries
-    .filter((entry) => ["book", "meme", "person", "resource"].includes(entry.kind))
     .map((entry) => ({
       slug: entry.slug,
       title: entry.kind === "person" || entry.kind === "resource" ? entry.data.name ?? "" : entry.data.title ?? "",

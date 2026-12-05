@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="為 hongkong-book.md 的新條目產生可複製的 AI 撰寫提示。">
+    <title>生成貢獻提示｜hongkong-book.md</title>
+    <link rel="stylesheet" href="./builder.css">
+    <script type="module" src="./builder.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrapper header-inner">
+        <a class="wordmark" href="../">hongkong-book.md</a>
+        <a href="https://github.com/Hong-Kong-Heritage-Archive/hongkong-book/blob/main/CONTRIBUTING.md">貢獻指南</a>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <h1>生成貢獻提示</h1>
+      <p class="intro">填寫條目資料，再將提示貼到你慣用的 AI 聊天工具。檢查 Markdown 初稿後，即可到 GitHub 提交。</p>
+
+      <nav class="type-switcher" role="tablist" aria-label="新增條目類型">
+        <button type="button" id="tab-book" role="tab" aria-controls="flow-book" aria-selected="true" data-flow="book">書籍</button>
+        <button type="button" id="tab-person" role="tab" aria-controls="flow-person" aria-selected="false" tabindex="-1" data-flow="person">人物</button>
+        <button type="button" id="tab-meme" role="tab" aria-controls="flow-meme" aria-selected="false" tabindex="-1" data-flow="meme">Meme／概念</button>
+        <button type="button" id="tab-resource" role="tab" aria-controls="flow-resource" aria-selected="false" tabindex="-1" data-flow="resource">資源</button>
+        <button type="button" id="tab-context" role="tab" aria-controls="flow-context" aria-selected="false" tabindex="-1" data-flow="context">Context 文章</button>
+      </nav>
+      <noscript><p class="notice">請啟用 JavaScript，以搜尋現有條目及產生提示。</p></noscript>
+      <p id="index-error" class="notice" role="status" hidden>條目索引載入失敗。請重新載入頁面後再試。</p>
+
+      <div class="builder-layout">
+        <form id="builder-form" novalidate>
+          <section id="flow-book" class="flow" role="tabpanel" aria-labelledby="tab-book">
+            <div class="card book-basics">
+              <h2>新書基本資料</h2>
+              <div class="fields">
+                <label>書名 <span class="required">必填</span><input name="title" required></label>
+                <label>類型 <span class="required">必填</span>
+                  <select name="type" required>
+                    <option value="">選擇書籍類型</option>
+                    <option value="fiction">虛構作品（fiction）</option>
+                    <option value="non-fiction">非虛構作品（non-fiction）</option>
+                  </select>
+                </label>
+                <label>作者<input name="author"></label>
+                <label>出版年份<input type="number" name="year" min="0" step="1" inputmode="numeric"></label>
+                <label>ISBN<input name="isbn"></label>
+                <label>出版社<input name="publisher"></label>
+              </div>
+              <p class="help">不確定的書目資料可留空，提示會標記待查。</p>
+            </div>
+
+            <div class="card">
+              <h2>連結方式</h2>
+              <p class="help">請至少加入一項 Meme 連結或正式人物連結。你也可以在同一份提示建議新增 Meme 或升級人物頁。</p>
+              <div id="book-connections" class="stack"></div>
+              <button type="button" class="secondary" id="add-connection">新增連結方式</button>
+            </div>
+
+            <div class="card">
+              <h2>補充資料 <span class="required">選填</span></h2>
+              <div class="stack">
+                <div>
+                  <h3>相關書籍</h3>
+                  <p class="help">只加入有明確關聯的書籍。提示只會收錄已選關聯類型的書目。</p>
+                  <div id="related-books"></div>
+                </div>
+                <label>電子版狀態
+                  <select name="ecopy">
+                    <option value="">略過</option>
+                    <option value="available">有電子版</option>
+                    <option value="unavailable">沒有電子版</option>
+                    <option value="unknown">尚未查證</option>
+                  </select>
+                </label>
+                <div id="physical-access" hidden>
+                  <h3>實體書取得途徑</h3>
+                  <p class="help">沒有電子版時，請列出至少一個實體書取得途徑。同一資源在兩本或以上書籍出現時，可再用「資源」分頁升級。</p>
+                  <div id="physical-rows" class="stack"></div>
+                  <button type="button" class="secondary" id="add-physical">新增取得途徑</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="flow-person" class="flow" role="tabpanel" aria-labelledby="tab-person" hidden>
+            <div class="card">
+              <h2>確認人物出現的書籍</h2>
+              <p class="help">請選至少兩本以純文字提及這位人物的現有書籍。搜尋只涵蓋書名和 slug，請先確認人物出現在哪些書。</p>
+              <div id="person-books"></div>
+            </div>
+            <div class="card">
+              <h2>人物資料</h2>
+              <div id="person-fields" class="fields"></div>
+              <p class="notice">生平涉及具爭議的政治或法律歷史時，PR 須由兩位核心審核者聯署。 <a href="https://github.com/Hong-Kong-Heritage-Archive/hongkong-book/blob/main/EDITORIAL.md">審核規則</a></p>
+            </div>
+          </section>
+
+          <section id="flow-meme" class="flow" role="tabpanel" aria-labelledby="tab-meme" hidden>
+            <div class="card">
+              <h2>先搜尋現有概念</h2>
+              <p class="help">相近概念可能使用不同名稱或 slug。請先查閱搜尋結果，再決定是否有需要新增。</p>
+              <div id="meme-duplicates"></div>
+            </div>
+            <div class="card">
+              <fieldset>
+                <legend>這個概念屬於哪一類？ <span class="required">必選</span></legend>
+                <label class="choice">
+                  <input type="radio" name="classification" value="fact-based" required>
+                  <span><strong>可查證的事實（fact-based）</strong><span>例如條約、禁令或事件。年份以歷史事實的時間為準。</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="classification" value="original-argument" required>
+                  <span><strong>本站原創論述（original-argument）</strong><span>由本站提出的詮釋或批評框架。年份以本站首次提出的時間為準。</span></span>
+                </label>
+              </fieldset>
+              <p class="help">未能確認有可查證來源時，建議選「本站原創論述」。提示會要求 AI 核查分類。</p>
+            </div>
+            <div class="card">
+              <h2>基本資料</h2>
+              <div class="fields">
+                <label>標題（zh-HK） <span class="required">必填</span><input name="title" required></label>
+                <label>英文標題<input name="titleEn"></label>
+                <label>首次記錄或提出年份<input type="number" name="year" min="0" step="1" inputmode="numeric"></label>
+                <label>主題標籤<input name="themes" placeholder="用逗號分隔"></label>
+              </div>
+            </div>
+            <div class="card">
+              <h2>連結至現有書籍</h2>
+              <p class="help">請選至少一本書，並確認每本書與概念的關聯。</p>
+              <div id="meme-books"></div>
+            </div>
+          </section>
+
+          <section id="flow-resource" class="flow" role="tabpanel" aria-labelledby="tab-resource" hidden>
+            <div class="card">
+              <h2>確認引用資源的書籍</h2>
+              <p class="help">請選至少兩本在實體書取得途徑提及此資源的現有書籍。搜尋只涵蓋書名和 slug，請先確認資源出現在哪些書。</p>
+              <div id="resource-books"></div>
+            </div>
+            <div class="card">
+              <h2>資源資料</h2>
+              <div class="fields">
+                <label>名稱（zh-HK） <span class="required">必填</span><input name="name" required aria-describedby="resource-name-help"></label>
+                <label>英文名稱<input name="nameEn"></label>
+                <label>類型 <span class="required">必填</span><select name="type" required></select></label>
+                <label>網址<input type="url" name="url" placeholder="https://"></label>
+              </div>
+              <p id="resource-name-help" class="help">請沿用原書目中實體書取得途徑所用的名稱。</p>
+            </div>
+          </section>
+
+          <section id="flow-context" class="flow" role="tabpanel" aria-labelledby="tab-context" hidden>
+            <div class="card">
+              <h2>文章資料</h2>
+              <div class="fields">
+                <label>標題（zh-HK） <span class="required">必填</span><input name="title" required></label>
+                <label>類型 <span class="required">必填</span>
+                  <select name="type" required>
+                    <option value="">選擇文章類型</option>
+                    <option value="era">年代（era）</option>
+                    <option value="place">地點（place）</option>
+                    <option value="theme">主題（theme）</option>
+                  </select>
+                </label>
+              </div>
+              <fieldset class="contested">
+                <legend>題材是否具政治或歷史爭議性？</legend>
+                <label class="choice compact"><input type="radio" name="contested" value="yes" checked> 是</label>
+                <label class="choice compact"><input type="radio" name="contested" value="no"> 否</label>
+              </fieldset>
+              <p id="context-review" class="notice">爭議題材須寫 Perspectives 一節，提交的 PR 須由兩位核心審核者聯署。</p>
+            </div>
+            <div class="card">
+              <h2>相關現有書籍</h2>
+              <p class="help">建議加入與文章有關的書籍，讓讀者可以從正文連到延伸閱讀。</p>
+              <div id="context-books"></div>
+            </div>
+          </section>
+        </form>
+
+        <aside class="card preview" aria-labelledby="preview-heading">
+          <h2 id="preview-heading">提示預覽</h2>
+          <textarea id="prompt" rows="13" readonly aria-labelledby="preview-heading" placeholder="產生的提示會顯示在這裏"></textarea>
+          <div class="actions">
+            <button type="submit" class="primary" form="builder-form" id="generate" disabled>產生提示</button>
+            <button type="button" class="secondary" id="copy" disabled>複製提示</button>
+          </div>
+          <p id="feedback" class="help" role="status"></p>
+        </aside>
+      </div>
+    </main>
+
+    <template id="person-template">
+      <label>姓名（zh-HK） <span class="required">必填</span><input name="name" required></label>
+      <label>英文姓名<input name="nameEn"></label>
+      <label>出生年份<input type="number" name="born" min="0" step="1" inputmode="numeric"></label>
+      <label>逝世年份（如適用）<input type="number" name="died" min="1" step="1" inputmode="numeric"></label>
+      <label>身分／角色<input name="roles" placeholder="用逗號分隔"></label>
+      <label>主題標籤<input name="themes" placeholder="用逗號分隔"></label>
+    </template>
+
+    <template id="physical-template">
+      <div class="fields">
+        <label>類型<select name="type"></select></label>
+        <label>名稱<input name="name"></label>
+        <label>網址（選填）<input type="url" name="url" placeholder="https://"></label>
+        <label>備註（選填）<input name="notes"></label>
+      </div>
+    </template>
+  </body>
+</html>
