@@ -80,6 +80,7 @@ status: draft
 ### 作者訪談與文學評論
 
 - Alec Ash，〈[Lau Yee-Wa on Hong Kong Fiction](https://chinabooksreview.com/2025/02/04/ep-17-lau-yee-wa/)〉，China Books Review，2025年2月4日。劉綺華談及《失語》的創作背景、個人求職經歷、香港的語言環境與身份認同。訪談附有文字紀錄。
+- 離散日記，〈[《失語》——活了下來，但保住了甚麼？](https://estherway.substack.com/p/ea2)〉，Esther’s Substack。從兩位中文科教師的處境出發，探討小說中的語言、職場與求存代價。
 
 ### 作品反響
 
