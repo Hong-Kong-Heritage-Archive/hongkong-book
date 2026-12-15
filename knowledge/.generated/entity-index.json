@@ -126,6 +126,12 @@
     "path": "knowledge/context/eras/early-colonial-era.md"
   },
   {
+    "slug": "emigration-waves",
+    "title": "香港移民潮",
+    "type": "meme",
+    "path": "knowledge/memes/emigration-waves.md"
+  },
+  {
     "slug": "fictive-kinship",
     "title": "擬親屬／擬血親",
     "type": "meme",
@@ -250,6 +256,12 @@
     "title": "截拳道",
     "type": "meme",
     "path": "knowledge/memes/jeet-kune-do.md"
+  },
+  {
+    "slug": "jia-suo",
+    "title": "家鎖：華人家庭這個巨獸",
+    "type": "book",
+    "path": "knowledge/books/non-fiction/jia-suo/index.md"
   },
   {
     "slug": "jianghu-code-to-deductive-truth",
@@ -504,10 +516,22 @@
     "path": "knowledge/books/non-fiction/the-other-hong-kong-women/index.md"
   },
   {
+    "slug": "third-generation",
+    "title": "第三代香港人",
+    "type": "meme",
+    "path": "knowledge/memes/third-generation.md"
+  },
+  {
     "slug": "three-forces",
     "title": "三方夾縫",
     "type": "meme",
     "path": "knowledge/memes/three-forces.md"
+  },
+  {
+    "slug": "tongueless",
+    "title": "失語",
+    "type": "book",
+    "path": "knowledge/books/fiction/tongueless/index.md"
   },
   {
     "slug": "traditional-simplified-anxiety",
@@ -592,6 +616,12 @@
     "title": "陰兵借道",
     "type": "book",
     "path": "knowledge/books/fiction/yin-bing-jie-dao/index.md"
+  },
+  {
+    "slug": "you-must-take-part-in-revolution",
+    "title": "You Must Take Part in Revolution",
+    "type": "book",
+    "path": "knowledge/books/fiction/you-must-take-part-in-revolution/index.md"
   },
   {
     "slug": "zaap-ga",
