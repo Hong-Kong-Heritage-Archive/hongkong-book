@@ -30,6 +30,8 @@ memes:
     relation: critiques
   - slug: emigration-waves
     relation: exemplifies
+  - slug: unspoken-mental-illness
+    relation: exemplifies
 availability:
   ecopy: available
   ecopy_sources:
