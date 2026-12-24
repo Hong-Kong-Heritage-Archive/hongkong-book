@@ -1,6 +1,6 @@
 ---
 name: 李碧華
-name_en: "Lilian Lee / Lee Pik-Wah"
+name_en: Lilian Lee / Lee Pik-Wah (Li Bi Hua/Li Pi-Hua, Pinyin; Lei Bik Waa, Jyutping)
 born: 1958   # <!-- verify --> 來源有 1958 與 1959 兩說，待核實
 # died: 省略（在世）
 roles: [author, screenwriter, columnist]

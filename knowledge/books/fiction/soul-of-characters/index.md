@@ -2,7 +2,7 @@
 ---
 title: 字之魂
 title_en: "Soul of Characters (working translation, no official English edition; 4 volumes)"
-authors: [ye-tau-ji]
+authors: [je-tau-zi]
 people: []
 year: 0   # verify: exact publication year of vol.1 not confirmed in available sources
 publisher: 台灣角川

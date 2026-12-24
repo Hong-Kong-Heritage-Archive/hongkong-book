@@ -18,7 +18,7 @@ memes:
     relation: exemplifies
 people:
   - jin-yong
-  - ni-kuang
+  - ni-kuang-wisely
 ---
 
 # 我看金庸小說

@@ -1,8 +1,7 @@
-<!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 冒業
-name_en: "Mo Yip"
-born: 0   # verify: birth year not confirmed in available sources
+name_en: Mo Yip, Faker
+born: 0   # known only as "九十後(90年代生)" (born in the 1990s) — exact year unconfirmed, don't guess
 roles: [author, science-fiction-writer, mystery-writer, critic, genre-historian]
 themes: [推理小說, 科幻小說, 文學評論, 香港推理小說崛起]
 # books: 由 sync.js 自動從各書 authors:/people: 欄位產生，請勿手動編輯

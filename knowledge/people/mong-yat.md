@@ -1,7 +1,7 @@
 <!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 望日
-name_en: "Mong Yat (Tse Man-kit, real name)"
+name_en: Mong Yat (Tse Man-kit, real name)
 born: 1983
 roles: [author, science-fiction-writer, mystery-writer, publisher]
 themes: [科幻小說, 推理小說, 香港推理小說崛起, 香港出版史]

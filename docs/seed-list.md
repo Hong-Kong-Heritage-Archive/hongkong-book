@@ -100,20 +100,20 @@ The candidate list below was a starting proposal. Actual picks for the pilot don
 | Person | Roles | Linked from |
 |---|---|---|
 | `jin-yong` (金庸) | author | 射鵰英雄傳 (`authors:`) ↔ 誰是大英雄, 情為何物 (`people:`) — **the same person as author in fiction and subject in non-fiction**, the case this entity type exists for |
-| `wu-oi-yee` (吳靄儀) | author, critic, barrister, legislator | 誰是大英雄, 情為何物 (`authors:`) — biography (including contested legal/political history) lives here once, not duplicated across both book files |
+| `ng-ngoi-yee` (吳靄儀) | author, critic, barrister, legislator | 誰是大英雄, 情為何物 (`authors:`) — biography (including contested legal/political history) lives here once, not duplicated across both book files |
 | `chan-ho-kei` (陳浩基) | author, mystery-writer | 13.67 ↔ 偵探冰室 (`authors:` on both) — created the moment a second real book justified it, per the bar set when the people/ slice was designed |
 | `hak-miu-c` (黑貓C) | author, mystery-writer | 偵探冰室 ↔ 崩堤之夏 (`authors:` on both) — same bar as 陳浩基; a pen name with no publicly known legal name, `born: 0` reflects that honestly rather than guessing |
 | `bruce-lee` (李小龍) | martial artist, actor, philosopher | Be Water, My Friend (`people:`, as subject) — connects to *two* memes (`be-water`, `jeet-kune-do`) rather than another book, showing the person layer isn't only for cross-book links |
-| `ye-tau-ji` (夜透紫) | author, light-novel writer | Same justification pattern as Bruce Lee — only 1 fully-catalogued book (字之魂), but connects `traditional-simplified-anxiety` and the 倪匡科幻獎 award-name link to 倪匡. Her page explicitly corrects an overstated claim about co-authoring the *catalogued* 偵探冰室 volume — she joined a later, uncatalogued volume, and the entry says so rather than fudging the timeline |
+| `je-tau-zi` (夜透紫) | author, light-novel writer | Same justification pattern as Bruce Lee — only 1 fully-catalogued book (字之魂), but connects `traditional-simplified-anxiety` and the 倪匡科幻獎 award-name link to 倪匡. Her page explicitly corrects an overstated claim about co-authoring the *catalogued* 偵探冰室 volume — she joined a later, uncatalogued volume, and the entry says so rather than fudging the timeline |
 | `liu-yi-chang` (劉以鬯) | author, novelist, editor | 酒徒 (`authors:`) — added directly on GitHub, not via this chat |
 | `yi-shu` (亦舒) | author, columnist, urban fiction writer | 喜寶 ↔ 玫瑰的故事 ↔ 我的前半生 — the only person page so far connecting 3 catalogued books, not just 2. Real sibling of 倪匡 (both surnamed 倪), both worked at 《明報》 — a genuine family connection, not a coincidence |
 | `lui-tai-lok` (呂大樂) | sociologist, author | 四代香港人 (author) ↔ 她者 (preface) — upgraded from plain-name placeholder once the preface credit gave him a second real connection |
-| `tam-kim` (譚劍) | author, sci-fi/mystery writer | 偵探冰室 ↔ 偵探冰室．靈 — refactored from plain-name placeholder once 偵探冰室．靈 (added independently on GitHub) made the second-book connection real |
-| `man-sin` (文善) | author, mystery writer | 偵探冰室 ↔ 偵探冰室．靈 — same refactor |
-| `mok-lei-si` (莫理斯) | author, mystery writer | 香江神探福邇，字摩斯 ↔ 偵探冰室．靈 — his 2nd-book connection came from a different pairing than the other four (his first book was already catalogued; 偵探冰室．靈 was the second) |
+| `albert-tam` (譚劍) | author, sci-fi/mystery writer | 偵探冰室 ↔ 偵探冰室．靈 — refactored from plain-name placeholder once 偵探冰室．靈 (added independently on GitHub) made the second-book connection real |
+| `mannshin` (文善) | author, mystery writer | 偵探冰室 ↔ 偵探冰室．靈 — same refactor |
+| `trevor-morris` (莫理斯) | author, mystery writer | 香江神探福邇，字摩斯 ↔ 偵探冰室．靈 — his 2nd-book connection came from a different pairing than the other four (his first book was already catalogued; 偵探冰室．靈 was the second) |
 | `mong-yat` (望日) | author, publisher | 偵探冰室 ↔ 偵探冰室．靈 — also the actual founder of 星夜出版, the press that published both books; not just a co-author |
 | `mo-yip` (冒業) | author, critic, genre-historian | 偵探冰室 ↔ 偵探冰室．靈 — also translated a Japanese scholar's history of HK mystery fiction into Chinese |
-| `ni-kuang` (倪匡) | author, screenwriter, mystery/sci-fi writer | 追龍 ↔ 闖禍 ↔ 命運 ↔ 新年 (`authors:` on all four) — four books by one author, three now carrying the political-prophecy meme after correction; his own biography (fled mainland land-reform violence, close friend of 金庸, founder of the 金學 tradition before 吳靄儀) also cross-links to the existing 金庸/明報 cluster |
+| `ni-kuang-wisely` (倪匡) | author, screenwriter, mystery/sci-fi writer | 追龍 ↔ 闖禍 ↔ 命運 ↔ 新年 (`authors:` on all four) — four books by one author, three now carrying the political-prophecy meme after correction; his own biography (fled mainland land-reform violence, close friend of 金庸, founder of the 金學 tradition before 吳靄儀) also cross-links to the existing 金庸/明報 cluster |
 
 Other books' `authors:`/`people:` fields still hold plain-name placeholders (Greg Girard, Ian Lambot, 程翔, 吳荻舟, 何明修, 黃耀忠, 徐承恩, 魯金) rather than blocking on a person page for everyone — see `.github/instructions/people.instructions.md` for why that's deliberate, not a shortcut to fix later. (莫理斯, 譚劍, 文善, 望日, 冒業 have since crossed the 2-book bar and got real person pages — see the People table above.)
 

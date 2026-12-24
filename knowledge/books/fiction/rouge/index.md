@@ -2,7 +2,7 @@
 ---
 title: 胭脂扣
 title_en: "Rouge"
-authors: [li-bi-hua]
+authors: [lee-pik-wah]
 people: []
 year: 1985
 publisher: 天地圖書

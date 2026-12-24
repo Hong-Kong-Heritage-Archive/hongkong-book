@@ -2,7 +2,7 @@
 ---
 title: 新年
 title_en: "The New Year (Wisely series #34)"
-authors: [ni-kuang]
+authors: [ni-kuang-wisely]
 year: 1973
 publisher: 明報（連載，1973年1月2日至2月22日）；其後結集出版社不一，版本待查證
 isbn: ""   # verify

@@ -1,7 +1,7 @@
 <!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 譚劍
-name_en: "Tam Kim (Albert Tam)"
+name_en: Albert Tam (Tam Kim, Jyutping)
 born: 1972
 roles: [author, science-fiction-writer, mystery-writer, genre-historian]
 themes: [科幻小說, 推理小說, 香港社區書寫, 香港推理小說崛起]

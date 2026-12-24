@@ -3,7 +3,7 @@
      sign-off from at least two core reviewers before merge, not one. -->
 ---
 name: 吳靄儀
-name_en: Margaret Ng
+name_en: "Margaret Ng Ngoi-yee (Jyutping: Wu Oi Yee)"
 born: 1948
 roles: [author, critic, barrister, legislator]
 themes: [金庸小說研究, 香港法律界, 香港民主派, 出版自由]
