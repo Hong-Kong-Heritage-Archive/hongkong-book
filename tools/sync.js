@@ -481,12 +481,20 @@ async function main() {
     }
   }
 
+  const updatedDates = new Map(
+    await Promise.all(entries.map(async (entry) => [
+      entry.relPath,
+      await getLastUpdatedAt(entry, gitDates, previousUpdatedDates)
+    ]))
+  )
+
   await fs.rm(GENERATED_CONTENT_DIR, { recursive: true, force: true })
   await ensureDir(GENERATED_CONTENT_DIR)
 
   for (const entry of entries) {
     const outputPath = path.join(GENERATED_CONTENT_DIR, entry.relPath)
     const data = JSON.parse(JSON.stringify(entry.data ?? {}))
+    data.modified = updatedDates.get(entry.relPath) ?? ""
 
     if (entry.kind === "person" && !data.title) {
       data.title = data.name ?? entry.slug
@@ -509,12 +517,12 @@ async function main() {
   }
 
   const entityIndex = await Promise.all(
-    entries.map(async (entry) => ({
+    entries.map((entry) => ({
       slug: entry.slug,
       title: entry.kind === "person" || entry.kind === "resource" ? entry.data.name ?? "" : entry.data.title ?? "",
       type: entry.kind,
       path: entry.relPath,
-      updated_at: await getLastUpdatedAt(entry, gitDates, previousUpdatedDates)
+      updated_at: updatedDates.get(entry.relPath) ?? ""
     }))
   )
   entityIndex.sort((a, b) => a.slug.localeCompare(b.slug, "zh-HK"))
