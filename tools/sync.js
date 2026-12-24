@@ -31,6 +31,7 @@ const GENERATED_ENTITY_INDEX_SITE_PATH = path.join(GENERATED_CONTENT_DIR, "knowl
 const RAG_EXPORT_PATH = path.join(ROOT_DIR, "export", "rag.jsonl")
 const LLMS_PATH = path.join(ROOT_DIR, "llms.txt")
 const NEWEST_PATH = path.join(ROOT_DIR, "docs", "newest.md")
+const TERMINOLOGY_PATH = path.join(ROOT_DIR, "TERMINOLOGY.md")
 const execFileAsync = promisify(execFile)
 
 async function getKnowledgeUpdateDates() {
@@ -230,11 +231,11 @@ function generateLandingPageMarkdown({ counts, generatedAt, repoBaseUrl, branch 
   const exploreUrl = "./knowledge/books/"
   const graphViewUrl = "./graph/"
   const newestUrl = "./newest/"
+  const terminologyUrl = "./terminology/"
   const knowledgeTreeUrl = `${repoBaseUrl}/tree/${branch}/knowledge`
   const issueUrl = `${repoBaseUrl}/issues/new`
   const pullsUrl = `${repoBaseUrl}/pulls`
   const specUrl = `${repoBaseUrl}/blob/${branch}/docs/spec.md`
-  const terminologyUrl = `${repoBaseUrl}/blob/${branch}/TERMINOLOGY.md`
   const contributingUrl = `${repoBaseUrl}/blob/${branch}/CONTRIBUTING.md`
   const noticeUrl = `${repoBaseUrl}/blob/${branch}/NOTICE.md`
   const bookTemplateUrl = `${repoBaseUrl}/blob/${branch}/knowledge/books/_template.md`
@@ -555,6 +556,13 @@ async function main() {
 
   const newestMarkdown = await fs.readFile(NEWEST_PATH, "utf8")
   await writeTextFile(path.join(GENERATED_CONTENT_DIR, "newest", "index.md"), newestMarkdown)
+
+  const terminologyMarkdown = await fs.readFile(TERMINOLOGY_PATH, "utf8")
+  const terminologyWithEdit = withEditLink(terminologyMarkdown, "TERMINOLOGY.md")
+  await writeTextFile(
+    path.join(GENERATED_CONTENT_DIR, "terminology", "index.md"),
+    matter.stringify(terminologyWithEdit, { title: "用語及標籤規範" })
+  )
 
   const ragRecords = entries.flatMap((entry) => toRagRecords(entry))
   const ragLines = ragRecords.map((record) => JSON.stringify(record)).join("\n")
