@@ -1,7 +1,6 @@
-<!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 莫理斯
-name_en: "Mo Lei-si (Trevor Morris; pen name)"
+name_en: Mok Lei-si (Jyutping; Trevor Michael Morris, pen name)
 born: 1965
 roles: [author, mystery-writer, lawyer, academic]
 themes: [推理小說, 晚清香港, 福爾摩斯改編, 香港推理小說崛起]
@@ -12,7 +11,7 @@ status: draft
 
 ## 30-Second Overview
 
-莫理斯（1965年生，本名Trevor Morris，莫文蔚兄長）是劍橋大學法律學博士、香港大學兼任法律系副教授，以「魔改」柯南‧道爾《福爾摩斯探案》而成的《神探福邇，字摩斯》系列聞名，並參與《偵探冰室》系列。
+莫理斯（1965年生，本名Trevor Michael Morris，莫文蔚兄長）是劍橋大學法律學博士、香港大學兼任法律系副教授，以「魔改」柯南‧道爾《福爾摩斯探案》而成的《神探福邇，字摩斯》系列聞名，並參與《偵探冰室》系列。
 
 ## 5-Minute Summary
 

@@ -1,7 +1,7 @@
 <!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 亦舒
-name_en: "Yi Shu (Ni Yi-shu, born Ni Yi-shu; sister of 倪匡)"
+name_en: Yi Shu (Ni Yi-shu, born Ni Yi-shu; sister of 倪匡)
 born: 1946
 roles: [author, columnist, journalist, government-information-officer]
 themes: [都市言情小說, 女性獨立, 香港報業史]
@@ -20,4 +20,4 @@ status: draft
 
 ## Why They Matter (to Hong Kong books)
 
-亦舒是本站目前唯一連結三本已收錄書籍的女性作家——《喜寶》《玫瑰的故事》《我的前半生》（詳見本站條目）——三書皆是「都市女性獨立／清醒愛情」meme的核心錨定作品（詳見 meme：[都市女性獨立／清醒愛情](/knowledge/memes/urban-women-clear-eyed-love)）。她本人的身世，亦為本站已收錄的倪匡（[人物條目](/knowledge/people/ni-kuang)）條目增添重要的家族連結——兩人是兄妹，皆曾任職《明報》，與金庸同屬一個香港報業孕育大眾文學的世代。評論界常將她與台灣言情小說家瓊瑤相提並論：瓊瑤重感性、相信愛情可超越物質；亦舒則重理性，堅信愛情終究無法脫離現實與物質的考量——這一對照，正是本站藉她的作品，補足此前meme collection偏向政治敘事與男性視角的重要嘗試。
+亦舒是本站目前唯一連結三本已收錄書籍的女性作家——《喜寶》《玫瑰的故事》《我的前半生》（詳見本站條目）——三書皆是「都市女性獨立／清醒愛情」meme的核心錨定作品（詳見 meme：[都市女性獨立／清醒愛情](/knowledge/memes/urban-women-clear-eyed-love)）。她本人的身世，亦為本站已收錄的倪匡（[人物條目](/knowledge/people/ni-kuang-wisely)）條目增添重要的家族連結——兩人是兄妹，皆曾任職《明報》，與金庸同屬一個香港報業孕育大眾文學的世代。評論界常將她與台灣言情小說家瓊瑤相提並論：瓊瑤重感性、相信愛情可超越物質；亦舒則重理性，堅信愛情終究無法脫離現實與物質的考量——這一對照，正是本站藉她的作品，補足此前meme collection偏向政治敘事與男性視角的重要嘗試。

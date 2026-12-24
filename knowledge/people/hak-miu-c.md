@@ -1,8 +1,7 @@
-<!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 黑貓C
-name_en: Hak Miu C
-born: 0   # known only as "80年代生" (born in the 1980s) — exact year unconfirmed, don't guess
+name_en: Hak Miu C  # unconfirmed, placeholder only
+born: 0   # known only as "八十後(80年代生)" (born in the 1980s) — exact year unconfirmed, don't guess
 roles: [author, mystery-writer, light-novel-writer]
 themes: [推理小說, 反送中文學, 網絡小說]
 # books: 由 sync.js 自動從各書 authors:/people: 欄位產生，請勿手動編輯
@@ -16,7 +15,12 @@ status: draft
 
 ## 5-Minute Summary
 
-黑貓C的創作路徑本身橫跨多種類型：2015年起在網上連載科幻、奇幻小說，2016年以武俠小說《從等級1到武林盟主》系列出道，同年轉向以數學概念為題材創作推理小說，2017年即憑《歐幾里得空間的殺人魔》獲得香港推理小說作家少有的國際級獎項。2019年他參與《偵探冰室》，貢獻短篇〈太陽黑子少年少女〉，以動漫節為背景，融合輕小說與推理兩種風格。2020年，他推出轉向截然不同基調的長篇《崩堤之夏》——直接以2019年反送中運動為題材，六位主要角色橫跨抗爭者、記者、警察三種身分，敘事由六四30週年悼念晚會開展，止於8月31日太子站事件。
+黑貓C的創作路徑本身橫跨多種類型：
+2015年起在網上連載科幻、奇幻小說，2016年以武俠小說《從等級1到武林盟主》系列出道，同年轉向以數學概念為題材創作推理小說，2017年即憑《歐幾里得空間的殺人魔》獲得香港推理小說作家少有的國際級獎項。
+
+2019年他參與《偵探冰室》，貢獻短篇〈太陽黑子少年少女〉，以動漫節為背景，融合輕小說與推理兩種風格。
+
+2020年，他推出轉向截然不同基調的長篇《崩堤之夏》——直接以2019年反送中運動為題材，六位主要角色橫跨抗爭者、記者、警察三種身分，敘事由六四30週年悼念晚會開展，止於8月31日太子站事件。
 
 ## Why They Matter (to Hong Kong books)
 

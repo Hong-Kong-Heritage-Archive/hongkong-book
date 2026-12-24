@@ -2,7 +2,7 @@
 ---
 title: 闖禍
 title_en: "Wreaking Havoc (Wisely series #92)"
-authors: [ni-kuang]
+authors: [ni-kuang-wisely]
 year: 0   # verify: exact serialization year not confirmed in available sources
 publisher: 明報（連載）；其後結集出版社不一，版本待查證
 isbn: ""   # verify

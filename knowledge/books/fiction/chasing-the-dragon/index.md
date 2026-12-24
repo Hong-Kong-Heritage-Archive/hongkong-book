@@ -2,7 +2,7 @@
 ---
 title: 追龍
 title_en: "Chasing the Dragon (Wisely series #52)"
-authors: [ni-kuang]
+authors: [ni-kuang-wisely]
 year: 1983
 publisher: 明報（連載）；其後結集出版社不一，版本待查證
 isbn: ""   # verify: multiple reprint editions exist, no single canonical ISBN confirmed

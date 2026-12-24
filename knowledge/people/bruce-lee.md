@@ -1,7 +1,7 @@
 <!-- Drafted as a Phase 0 worked example with AI research assistance. Verify before merge. -->
 ---
 name: 李小龍
-name_en: Bruce Lee
+name_en: Bruce Lee(Born Lee Jun-fan; Lee Siu-lung, Jyutping)
 born: 1940
 died: 1973
 roles: [martial-artist, actor, philosopher, jeet-kune-do-founder]

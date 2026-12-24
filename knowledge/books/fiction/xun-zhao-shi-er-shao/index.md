@@ -1,7 +1,7 @@
 ---
 title: 尋找十二少
 title_en: "Searching for the Twelfth Young Master"
-authors: [li-bi-hua]
+authors: [lee-pik-wah]
 people: []
 year: 2021
 publisher: 天地圖書

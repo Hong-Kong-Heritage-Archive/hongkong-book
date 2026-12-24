@@ -2,7 +2,7 @@
 ---
 title: 香江神探福邇，字摩斯2：生死決戰
 title_en: "The Great Hong Kong Detective: The Final Duel"
-authors: [mok-lei-si]
+authors: [trevor-morris]
 people: []
 year: 2022
 publisher: 遠流出版公司

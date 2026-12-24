@@ -33,7 +33,7 @@ If the author doesn't have a person page yet, it's fine to put their plain name 
 
 ## Political sensitivity
 
-Some people documented here (see `wu-oi-yee.md` for the working example) have real, contested legal or political histories. Per `EDITORIAL.md`, a person entry whose biography touches contested political or legal history requires sign-off from at least two core reviewers before merge — same rule as a book's "Why It Matters" section. State facts plainly and attribute claims to sources; don't editorialize on the legitimacy of a prosecution, conviction, or political position.
+Some people documented here (see `ng-ngoi-yee.md` for the working example) have real, contested legal or political histories. Per `EDITORIAL.md`, a person entry whose biography touches contested political or legal history requires sign-off from at least two core reviewers before merge — same rule as a book's "Why It Matters" section. State facts plainly and attribute claims to sources; don't editorialize on the legitimacy of a prosecution, conviction, or political position.
 
 ## Body sections
 

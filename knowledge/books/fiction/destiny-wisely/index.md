@@ -2,7 +2,7 @@
 ---
 title: 命運
 title_en: "Destiny (Wisely series #56)"
-authors: [ni-kuang]
+authors: [ni-kuang-wisely]
 year: 0   # verify: approximate mid-1980s based on series numbering (between #52 追龍 and later works), exact year unconfirmed
 publisher: 明報（連載）；其後結集出版社不一，版本待查證
 isbn: ""   # verify

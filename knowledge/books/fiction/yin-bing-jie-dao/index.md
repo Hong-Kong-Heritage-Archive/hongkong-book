@@ -1,7 +1,7 @@
 ---
 title: 陰兵借道
 title_en: "Yin Bing Jie Dao / Borrowing the Way for the Yin Soldiers"
-authors: [li-bi-hua]
+authors: [lee-pik-wah]
 people: []
 year: 2021
 publisher: 天地圖書
