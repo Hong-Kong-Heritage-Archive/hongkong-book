@@ -2,6 +2,8 @@
 
 import fs from "node:fs/promises"
 import path from "node:path"
+import { execFile } from "node:child_process"
+import { promisify } from "node:util"
 
 import matter from "gray-matter"
 
@@ -28,6 +30,71 @@ const GENERATED_ENTITY_INDEX_PATH = path.join(ROOT_DIR, "knowledge", ".generated
 const GENERATED_ENTITY_INDEX_SITE_PATH = path.join(GENERATED_CONTENT_DIR, "knowledge", ".generated", "entity-index.json")
 const RAG_EXPORT_PATH = path.join(ROOT_DIR, "export", "rag.jsonl")
 const LLMS_PATH = path.join(ROOT_DIR, "llms.txt")
+const NEWEST_PATH = path.join(ROOT_DIR, "docs", "newest.md")
+const TERMINOLOGY_PATH = path.join(ROOT_DIR, "TERMINOLOGY.md")
+const execFileAsync = promisify(execFile)
+
+async function getKnowledgeUpdateDates() {
+  try {
+    const { stdout } = await execFileAsync(
+      "git",
+      ["log", "--full-history", "--date=short", "--format=__COMMIT__%cs", "--name-only", "--", "knowledge"],
+      { cwd: ROOT_DIR, maxBuffer: 10 * 1024 * 1024 }
+    )
+
+    const dates = new Map()
+    let commitDate = ""
+    for (const line of stdout.split(/\r?\n/)) {
+      const value = line.trim()
+      if (!value) continue
+      if (value.startsWith("__COMMIT__")) {
+        commitDate = value.slice("__COMMIT__".length)
+      } else if (commitDate && !dates.has(value)) {
+        dates.set(value, commitDate)
+      }
+    }
+    return dates
+  } catch (error) {
+    console.warn("[警告] 無法讀取 Git 更新日期，將沿用索引或檔案修改時間：", error.message)
+    return new Map()
+  }
+}
+
+async function loadPreviousUpdatedDates() {
+  try {
+    const content = await fs.readFile(GENERATED_ENTITY_INDEX_PATH, "utf8")
+    const entries = JSON.parse(content)
+    return new Map(
+      entries
+        .filter((entry) => entry?.path && entry?.updated_at)
+        .map((entry) => [entry.path, entry.updated_at])
+    )
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      console.warn("[警告] 無法讀取既有 entity index：", error.message)
+    }
+    return new Map()
+  }
+}
+
+async function getLastUpdatedAt(entry, gitDates, previousDates) {
+  const gitDate = gitDates.get(entry.relPath)
+  if (gitDate) {
+    return gitDate
+  }
+
+  const previousDate = previousDates.get(entry.relPath)
+  if (previousDate) {
+    return previousDate
+  }
+
+  try {
+    const stat = await fs.stat(entry.absPath)
+    return stat.mtime.toISOString().slice(0, 10)
+  } catch {
+    return ""
+  }
+}
 
 function normalizeLinkTarget(link, sourceRelPath) {
   if (!link) {
@@ -163,11 +230,12 @@ function withEditLink(body, relPath) {
 function generateLandingPageMarkdown({ counts, generatedAt, repoBaseUrl, branch }) {
   const exploreUrl = "./knowledge/books/"
   const graphViewUrl = "./graph/"
+  const newestUrl = "./newest/"
+  const terminologyUrl = "./terminology/"
   const knowledgeTreeUrl = `${repoBaseUrl}/tree/${branch}/knowledge`
   const issueUrl = `${repoBaseUrl}/issues/new`
   const pullsUrl = `${repoBaseUrl}/pulls`
   const specUrl = `${repoBaseUrl}/blob/${branch}/docs/spec.md`
-  const terminologyUrl = `${repoBaseUrl}/blob/${branch}/TERMINOLOGY.md`
   const contributingUrl = `${repoBaseUrl}/blob/${branch}/CONTRIBUTING.md`
   const noticeUrl = `${repoBaseUrl}/blob/${branch}/NOTICE.md`
   const bookTemplateUrl = `${repoBaseUrl}/blob/${branch}/knowledge/books/_template.md`
@@ -228,6 +296,7 @@ description: 以合法、開放授權方式建立可供人類與 AI 閱讀的香
 ## 探索圖譜與原始資料
 
 - [探索知識圖譜](${graphViewUrl})
+- [瀏覽最新更新](${newestUrl})
 - [瀏覽 SSOT 原始資料（knowledge/）](${knowledgeTreeUrl})
 
 ## 為何採用 zh-HK
@@ -291,6 +360,10 @@ async function main() {
 
   const entries = result.entries
   const generatedAt = new Date().toISOString()
+  const [gitDates, previousUpdatedDates] = await Promise.all([
+    getKnowledgeUpdateDates(),
+    loadPreviousUpdatedDates()
+  ])
   const branch = process.env.HKB_GITHUB_BRANCH ?? "main"
   const repoBaseUrl = resolveEditBaseUrl()
   const entryByPath = new Map(entries.map((entry) => [entry.relPath, entry]))
@@ -408,12 +481,20 @@ async function main() {
     }
   }
 
+  const updatedDates = new Map(
+    await Promise.all(entries.map(async (entry) => [
+      entry.relPath,
+      await getLastUpdatedAt(entry, gitDates, previousUpdatedDates)
+    ]))
+  )
+
   await fs.rm(GENERATED_CONTENT_DIR, { recursive: true, force: true })
   await ensureDir(GENERATED_CONTENT_DIR)
 
   for (const entry of entries) {
     const outputPath = path.join(GENERATED_CONTENT_DIR, entry.relPath)
     const data = JSON.parse(JSON.stringify(entry.data ?? {}))
+    data.modified = updatedDates.get(entry.relPath) ?? ""
 
     if (entry.kind === "person" && !data.title) {
       data.title = data.name ?? entry.slug
@@ -435,14 +516,16 @@ async function main() {
     await writeTextFile(outputPath, output)
   }
 
-  const entityIndex = entries
-    .map((entry) => ({
+  const entityIndex = await Promise.all(
+    entries.map((entry) => ({
       slug: entry.slug,
       title: entry.kind === "person" || entry.kind === "resource" ? entry.data.name ?? "" : entry.data.title ?? "",
       type: entry.kind,
-      path: entry.relPath
+      path: entry.relPath,
+      updated_at: updatedDates.get(entry.relPath) ?? ""
     }))
-    .sort((a, b) => a.slug.localeCompare(b.slug, "zh-HK"))
+  )
+  entityIndex.sort((a, b) => a.slug.localeCompare(b.slug, "zh-HK"))
 
   const entityIndexJson = `${JSON.stringify(entityIndex, null, 2)}\n`
   await writeTextFile(GENERATED_ENTITY_INDEX_PATH, entityIndexJson)
@@ -478,6 +561,16 @@ async function main() {
     generatedAt
   })
   await writeTextFile(path.join(GENERATED_CONTENT_DIR, "graph", "index.md"), graphMarkdown)
+
+  const newestMarkdown = await fs.readFile(NEWEST_PATH, "utf8")
+  await writeTextFile(path.join(GENERATED_CONTENT_DIR, "newest", "index.md"), newestMarkdown)
+
+  const terminologyMarkdown = await fs.readFile(TERMINOLOGY_PATH, "utf8")
+  const terminologyWithEdit = withEditLink(terminologyMarkdown, "TERMINOLOGY.md")
+  await writeTextFile(
+    path.join(GENERATED_CONTENT_DIR, "terminology", "index.md"),
+    matter.stringify(terminologyWithEdit, { title: "用語及標籤規範" })
+  )
 
   const ragRecords = entries.flatMap((entry) => toRagRecords(entry))
   const ragLines = ragRecords.map((record) => JSON.stringify(record)).join("\n")
