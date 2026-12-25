@@ -19,7 +19,6 @@ availability:
   ecopy: available
   ecopy_sources: [博客來電子書, Readmoo 讀墨]
 contributors: []
-status: draft
 ---
 
 <!-- verify:
