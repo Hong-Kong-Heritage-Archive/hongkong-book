@@ -33,6 +33,10 @@ memes:
     relation: exemplifies
   - slug: jianghu-code-to-deductive-truth
     relation: exemplifies
+  - slug: my-city
+    relation: exemplifies
+  - slug: local-identity-and-community
+    relation: exemplifies
 editions: []
 contributors: []
 status: ready
@@ -63,6 +67,10 @@ status: ready
 與《如水革命》則形成另一個時間上的對照。《鬱躁的家邦》關心的是共同體如何在長期歷史中被想像及形成；《如水革命》展示的則是共同體如何在一次具體危機中被實踐。前者偏向身份及歷史敘事，後者偏向行動及協作，但兩者均支持「共同體可以透過非血緣關係建立」這個分析方向。
 
 最後，這四本書共同把「從江湖道義到推理真相」的框架推向更廣的社會史層面。原有 meme 關注香港文化中的正義敘事如何由私人道義轉向制度及理性；「擬親屬／擬血親」則補充另一條線：當血緣不再足以解釋現代城市的社會連帶時，人們如何透過共同生活、共同記憶、互助及共同目標建立新的「我們」。這並不是把四本書說成同一種思想，而是把它們放在同一個可比較的問題上：香港的社會秩序與共同體，究竟如何在血緣以外被製造出來？
+
+本書亦可從[我城](/knowledge/memes/my-city)閱讀：它追問香港人如何在歷史過程中，逐漸形成對這個地方的共同想像，亦即一座城市如何被理解為「我們的」家邦。以「我城」概括這個面向，是本站的詮釋。
+
+本書亦體現[本土身份與社群](/knowledge/memes/local-identity-and-community)：它從共同生活、制度經驗和文化記憶追溯香港的「我們」如何形成。這是本站的詮釋。
 
 ## Further Reading
 

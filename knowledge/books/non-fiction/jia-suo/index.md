@@ -30,6 +30,8 @@ memes:
     relation: critiques
   - slug: emigration-waves
     relation: exemplifies
+  - slug: staying-in-the-city
+    relation: critiques
 availability:
   ecopy: available
   ecopy_sources:
@@ -77,6 +79,8 @@ status: draft
 **需要強調：**譚蕙芸本人及本站所見書評均未以「第一代」「第三代」或「四代香港人」描述本書；以上連結屬本站詮釋，所依據的出生年份亦屬推算。現有「第一代香港人」meme 以1941年香港淪陷為錨點，惟本書父母的戰時經歷未經查證，本站只按出生年份作歸類，並不聲稱他們親歷淪陷。
 
 **與 meme「香港移民潮」的關係（exemplifies）：**本書是少見同時橫跨香港兩次移民潮的家庭紀錄（詳見 meme：[香港移民潮](/knowledge/memes/emigration-waves)）。九七前，一個中產家庭以移民加拿大作為面對前途不確定的保險，是第一波移民潮的典型路徑；2020年香港出現新一波移民潮時，作者卻逆向把家人帶回香港。本書的價值，在於呈現移民統計之外的私人一面：移居令兄長的治療中斷、家庭在異地更加孤立，而回流的動機不是前途或機會，而是照顧責任。
+
+**與 meme「留在此城」的關係（critiques）：**2020年移民潮出現之際，作者把家人接回香港。本站認為這令「留下」的圖像更複雜：回流主要出於照顧責任，而非單純出於對城市的歸屬（詳見 meme：[留在此城](/knowledge/memes/staying-in-the-city)）。這是本站的詮釋。
 
 ## Further Reading
 

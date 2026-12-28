@@ -13,6 +13,8 @@ themes: [城市書寫, 地圖與權力, 香港城市史, 文學虛構, 歷史記
 memes:
   - slug: jianghu-code-to-deductive-truth
     relation: exemplifies
+  - slug: my-city
+    relation: exemplifies
 editions:
   - lang: zh-HK
     title: "地圖集"
@@ -56,9 +58,12 @@ status: ready
 
 《地圖集》並不屬於典型推理小說，卻把「尋找真相」這個問題提升到城市本身：不是單純尋找一宗案件的答案，而是問一張地圖、一個地名、一段城市歷史究竟有多少是「被發現」，又有多少其實是「被建構」。因此，它可以作為該 meme 的旁支案例——從「偵探如何解讀線索」延伸到「讀者如何解讀城市」，使「真相」不再只是一個故事結局，而成為對地理、歷史及權力的閱讀問題。
 
+本書亦可從[我城](/knowledge/memes/my-city)閱讀：它借地圖、地名與虛構片段重新想像香港，讓書寫成為人與城市建立關係的一種方式，同時提醒讀者，任何一個版本的城市故事都不是理所當然。以「我城」概括這個面向，是本站的詮釋。
+
 ## Edition Differences
 
 1997年聯合文學初版是本書最早的書目版本。2011年聯經版本重新出版，ISBN為9789570838206；現有書目資料確認該版本的出版資料，但兩版之間具體內容修訂幅度仍需進一步比對，故本條目不把未經核實的差異寫成既定事實。2017年聯經二版ISBN為9789570849165，並由楊智恆繪製跨頁插畫，納入「董啟章作品集」。 [三民書目資料](https://www.sanmin.com.tw/product/index/006208375) [聯經出版資料](https://store.linkingbooks.com.tw/product/1841881)
+
 
 ## Further Reading
 
