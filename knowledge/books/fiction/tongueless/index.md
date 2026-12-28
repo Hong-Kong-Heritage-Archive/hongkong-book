@@ -22,7 +22,9 @@ memes:
   - slug: sai-gaai-jai
     relation: exemplifies
   - slug: language-policy-and-medium-of-instruction
-    relation: exemplifies    
+    relation: exemplifies   
+  - slug: chinese-teacher-plight
+    relation: exemplifies 
 availability:
   ecopy: unknown
   ecopy_sources: []
