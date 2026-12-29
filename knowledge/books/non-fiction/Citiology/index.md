@@ -1,6 +1,6 @@
 ---
 title: "城市學：香港文化筆記"
-title_en: "Chengshixue (Citiology/City Studies/Urbanology: Hong Kong Cultural Notes）
+title_en: "Chengshixue (Citiology/City Studies/Urbanology): Hong Kong Cultural Notes"
 authors: [pun-kwok-ling]
 people: []
 year: 2005
@@ -12,6 +12,8 @@ places: [tsim-sha-tsui, wan-chai, mong-kok, yau-ma-tei]
 themes: [城市書寫, 城市空間, 文化研究, 流行文化, 消費主義, 香港身份]
 memes:
   - slug: city-as-text
+    relation: exemplifies
+  - slug: prostitute-as-hong-kong-metaphor
     relation: exemplifies
 editions:
   - lang: zh-CN
@@ -47,6 +49,10 @@ status: draft
 
 其次，它讀的不限於實體空間。比喻、口號、笑話、流行曲和節慶同樣是分析材料，「城市文本」於是由建築和街道延伸至市民每天接收和轉述的語言與影像。
 
+本書亦與[妓女作為香港隱喻](/knowledge/memes/prostitute-as-hong-kong-metaphor)直接相關。第二部分以此為文章總題，下分四節，由西方殖民書寫、外來者眼光談到九七後的香港敘事，以這個比喻本身為分析對象。從目錄篇名看，蘇絲、蝴蝶和中國匣是三條可先追讀的線索，分別引向西方對香港的想像、外來者的目光和回歸前後的影像敘事。
+ 
+以下是本站提供的延伸對照，並非本書內容。鄭瑞琴分析陳果電影時提出反向例子：妓女代表中國大陸，香港反而處於嫖客一方。《否想香港》提供檢討慣常香港論述的批評角度；Shun Kiang 則主張以日常生活敘事理解《香港三部曲》英譯本中的人物處境，對寓言式讀法提出保留。
+
 它亦可與董啟章的[《地圖集》](/knowledge/books/fiction/ditu-ji)並讀。《地圖集》借虛構的考古和地圖學重讀香港的過去；本書則以評論文章閱讀作者身處的當下城市。兩書文類和方法不同，並置的用意是顯示「讀城」在香港書寫中可以有多種形式。這項比較是本站的編輯判斷，並不表示兩位作者之間有直接回應或承傳。
 
 ## Further Reading
@@ -54,3 +60,6 @@ status: draft
 - [香港閱讀城：《城市學──香港文化筆記》書目](https://www.hkreadingcity.net/book/details/579f07c76a0b6237418b4618)
 - [香港閱讀城：〈潘國靈的城市學〉](https://www.hkreadingcity.net/resource/57970b7a8d5b48d6563c9869)
 - [豆瓣：《城市學：香港文化筆記》](https://book.douban.com/subject/1827607/)
+- [鄭瑞琴：〈陳果電影中的妓女身份轉變〉，《二十一世紀》第73期（2002）](https://www.cuhk.edu.hk/ics/21c/media/articles/c073-200207018.pdf)
+- [《否想香港：歷史．文化．未來》（出版社簡介）](https://www.cite.com.tw/book?id=2775)
+- [Shun Kiang：論 *City of the Queen*，*The Global South* 11:1（2017）](https://muse.jhu.edu/pub/3/article/686830)
