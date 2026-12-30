@@ -15,6 +15,8 @@ memes:
     relation: exemplifies
   - slug: anti-extradition-movement
     relation: exemplifies
+  - slug: rewriting-fate
+    relation: subverts
 editions: []
 contributors: []
 status: draft

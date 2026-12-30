@@ -10,7 +10,11 @@ type: fiction
 era: [1970s]
 places: []
 themes: [科幻小說, 衛斯理系列, 寓言, 貪慾]
-memes: []
+memes:
+  - slug: police-corruption-icac
+    relation: exemplifies
+  - slug: science-explains-the-mystical
+    relation: exemplifies
 editions: []
 contributors: []
 status: draft
