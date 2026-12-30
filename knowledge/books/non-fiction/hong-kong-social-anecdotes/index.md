@@ -32,6 +32,8 @@ memes:
     relation: exemplifies
   - slug: jianghu-code-to-deductive-truth
     relation: exemplifies
+  - slug: police-corruption-icac
+    relation: exemplifies
 editions: []
 contributors: []
 status: ready

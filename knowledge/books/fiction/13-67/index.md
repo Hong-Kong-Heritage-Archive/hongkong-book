@@ -20,6 +20,8 @@ memes:
     relation: exemplifies
   - slug: jianghu-code-to-deductive-truth
     relation: exemplifies
+  - slug: police-corruption-icac
+    relation: exemplifies
 editions:
   - lang: zh-HK
     title: 13.67（香港修訂版）

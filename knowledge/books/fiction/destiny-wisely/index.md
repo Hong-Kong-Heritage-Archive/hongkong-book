@@ -13,6 +13,8 @@ themes: [科幻小說, 衛斯理系列, 命運與宿命論]
 memes:
   - slug: political-prophecy
     relation: exemplifies
+  - slug: rewriting-fate
+    relation: subverts
 editions: []
 contributors: []
 status: draft
